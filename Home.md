@@ -1,5 +1,5 @@
 # epoch
-## A time capsule social media platform
+A time capsule social media platform
 
 ## Project Summary and Vision
 Our team is building a new social media platform called ‘Epoch.’ The main feature of this platform is time-based posting. Think of a time capsule; where you open it up to find items from some time ago. In our platform, users can set a certain amount of time before their posts are released. These times can range from a few days to a year. Then when that time is up, that post is released to your feed. 
