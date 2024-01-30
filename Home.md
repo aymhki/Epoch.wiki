@@ -6,7 +6,10 @@ Our team is building a new social media platform called ‘Epoch.’ The main fe
 
 Posts don’t need to be time specific. They can simply go up instantly, effectively functioning like a normal social media platform. But we hope the unique time-capsule element is the main appeal of our platform. 
 
-We hope the platform allows users to reflect on their pasts when the post finally go up. Maybe you forgot all about the fun times you had last year. We also hope that users can look to the future, when making the posts, wondering what may change in their lives before it goes up.  
+We hope the platform allows users to reflect on their pasts when the post finally go up. Maybe you forgot all about the fun times you had last year. We also hope that users can look to the future, when making the posts, wondering what may change in their lives before it goes up.
+
+## Architecture Diagram
+[link to block diagram pdf](https://github.com/Aymanhki/Epoch/blob/main/Block%20Diagram.pdf) 
 
 ## Our Team
 - Ayman Agamy
