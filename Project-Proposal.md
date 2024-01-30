@@ -1,8 +1,8 @@
-##Codefathers Project Proposal 
+## Codefathers Project Proposal 
 
-#Epoch 
+# Epoch 
 
-##Project Summary and Vision 
+## Project Summary and Vision 
 
 <p>
 Our team is building a new social media platform called ‘Epoch.’ The main feature of this platform is time-based posting. Think of a time capsule; where you open it up to find items from some time ago. In our platform, users can set a certain amount of time before their posts are released. These times can range from a few days to a year. Then when that time is up, that post is released to your feed. 
@@ -20,7 +20,7 @@ We hope the platform allows users to reflect on their pasts when the post finall
 
 - TA – client 
 
-##Core features 
+## Core features 
 
 **Post** – Provide a mechanism for users to schedule posts to be published at a future date and time. Allow users to attach various types of media (images, videos, text) to their time capsule posts. 
 
@@ -30,7 +30,7 @@ We hope the platform allows users to reflect on their pasts when the post finall
 
 **Predictions** – Allow users to vote for the accuracy of a post.  
 
-####Non-Functional Feature 
+#### Non-Functional Feature 
 
 **Scalability** - Design the backend to handle a growing number of users and posts. 
 
