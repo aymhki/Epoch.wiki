@@ -34,7 +34,7 @@ We hope the platform allows users to reflect on their pasts when the post finall
 
 **Scalability** - Design the backend to handle a growing number of users and posts. 
 
-##Technologies: 
+## Technologies: 
 
 As we begin development, we looked at implementing our project using the following technologies. 
 
