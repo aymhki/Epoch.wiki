@@ -11,7 +11,8 @@ We hope the platform allows users to reflect on their pasts when the post finall
 ## Project Documentation
 - [Block Diagram](https://github.com/Aymanhki/Epoch/tree/main/epoch_project_documents/BlockDiagram)
 - [Testing Plan](https://github.com/Aymanhki/Epoch/tree/main/epoch_project_documents/TestingPlan)
-- [Sequence Diagrams](https://github.com/Aymanhki/Epoch/tree/main/epoch_project_documents/SequenceDiagrams) 
+- [Sequence Diagrams](https://github.com/Aymanhki/Epoch/tree/main/epoch_project_documents/SequenceDiagrams)
+- [Project Proposal](https://github.com/Aymanhki/Epoch/wiki/Project-Proposal)
 
 ## Our Team
 - Ayman Agamy
