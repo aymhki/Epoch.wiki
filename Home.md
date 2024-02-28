@@ -8,8 +8,10 @@ Posts don’t need to be time specific. They can simply go up instantly, effecti
 
 We hope the platform allows users to reflect on their pasts when the post finally go up. Maybe you forgot all about the fun times you had last year. We also hope that users can look to the future, when making the posts, wondering what may change in their lives before it goes up.
 
-## Architecture Diagram
-[link to block diagram pdf](https://github.com/Aymanhki/Epoch/blob/main/Block%20Diagram.pdf) 
+## Project Documentation
+- [Block Diagram](/epoch_project_documents/BlockDiagram)
+- [Testing Plan](/epoch_project_documents/TestingPlan)
+- [Sequence Diagrams](/epoch_project_documents/SequenceDiagrams) 
 
 ## Our Team
 - Ayman Agamy
