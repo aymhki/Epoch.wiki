@@ -12,7 +12,7 @@
 - Obaid Ali
 
 ## Agenda Items
-- Review requirements
+- Review requirements of technique sharing seminar
 - 
 
 ## Action Items
