@@ -137,6 +137,6 @@
 ### View Following/Followers
 
 - Be logged in. [Log in](#log-in-to-an-account)
-- Navigate to your profile page of some user's profile page. [View profile](#view-profile)[View User](#search-accounts)
+- Navigate to your profile page of some user's profile page. [View profile](#view-profile) , [View User](#search-accounts)
 - Click on the "Following: x" button to view the accounts this user is following.
 - Click on the "Followers: x" button to view the accounts that follow this user.
