@@ -29,7 +29,6 @@
 - Ayman will implement load testing.
 - Ayman will implement dedicate.
 - Obaid will implement share post.
-- List of Bug in discord
 - Ayman will work on some bugs (10, 11, 12)
 - Obaid will work on some bugs (3, 4)
 - Cedric will work on some bugs (1, 2, 5, 6)
