@@ -1,4 +1,4 @@
-# Epoch Manual Acceptance Tests
+# Epoch User Acceptance Tests
 
 ## Account Tests
 
