@@ -122,6 +122,14 @@
 - Deleted Post.
 
 
+### Dedicate a Post
+
+- Be logged in. [Log in](#log-in-to-an-account)
+- While creating a post [Log in](#make-a-post)
+- Type the "@" symbol followed by the username of the account you would like to tag/dedicate in the post body.
+
+
+
 ## Follow Tests
 
 ### Follow/Unfollow User
