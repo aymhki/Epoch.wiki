@@ -35,7 +35,7 @@
 ### View Profile
 
 - Be logged in. [log in](#log-in-to-an-account)
-- Navigate directly using URL.
+- Navigate directly using URL. 
   - type "../epoch/profile" or "../epoch/x" in the URL where x is your username to navigate directly to your profile page.
   - Viewed profile.
 - Use the Navigation Bar
@@ -48,7 +48,7 @@
 ### Search Accounts
 
 - Be logged in. [log in](#log-in-to-an-account)
-- Navigate directly using URL.
+- Navigate directly using URL. (do not to be logged in to view profiles this way)
   - type "../epoch/x" in the URL where x is the username for the account you wish to view to navigate directly to that account's profile page.
   - Searched Account.
 - type "../epoch/search" in the URL to navigate directly to the search page or click the "magnifying glass" icon in the top right of any page on the navigation bar.
@@ -128,6 +128,11 @@
 - While creating a post [Create a Post](#make-a-post)
 - Type the "@" symbol followed by the username of the account you would like to tag/dedicate in the post body.
 
+
+### Share a Post
+
+- While viewing a post you would like to share click the share button.
+- The link will be copied to your clipboard and you can share that link any way you'd like.
 
 
 ## Follow Tests
